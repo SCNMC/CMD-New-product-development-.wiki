@@ -21,4 +21,7 @@ Dit is de experience map van Nick:
 
 Om een overzicht te krijgen over de uitdaging in het creëren van de opdracht: het creëren van een pauzemoment bij de koffieapparaat, hebben wij de reframed challenge werkblad ingevuld. Wij hebben gekeken naar de situatie, gedrag en motivatie van de gebruiker op basis van de persona en experience map.
 
+<img width="424" alt="Schermafbeelding 2023-04-02 om 21 08 04" src="https://user-images.githubusercontent.com/90189750/229373689-33347716-65dc-4db1-9db5-bb8c11990a58.png">
+
+
 
